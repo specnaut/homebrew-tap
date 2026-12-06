@@ -1,28 +1,28 @@
 class Specnaut < Formula
   desc "AI project scaffolding CLI with auto-chained workflow, review, and backlog"
   homepage "https://specnaut.com"
-  version "9.5.1"
+  version "10.0.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/specnaut/specnaut-cli/releases/download/v9.5.1/specnaut-macos-arm64"
-      sha256 "19b3f1f76998fa8e8a1e400076ffff5ea68a289a6a43e616034e6a902c028ec2"
+      url "https://github.com/specnaut/specnaut-cli/releases/download/v10.0.0/specnaut-macos-arm64"
+      sha256 "c691ff7dbc10cbc09709ea246336f6a88113021423b7f2a75c7938fc781f0cf4"
     end
     on_intel do
-      url "https://github.com/specnaut/specnaut-cli/releases/download/v9.5.1/specnaut-macos-x64"
-      sha256 "d1ed9a1f290bf2fc1ec49a55f2ee29c14439e784fcaf2ff0bd323113c1db1448"
+      url "https://github.com/specnaut/specnaut-cli/releases/download/v10.0.0/specnaut-macos-x64"
+      sha256 "4ca3df101db4da7fa13f0faa9c7d205b2e391cba494df5116b6064e363bbfd73"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/specnaut/specnaut-cli/releases/download/v9.5.1/specnaut-linux-arm64"
-      sha256 "f27b0d4cd15c763ac84ad686b121df41dadc7193e427a2cfc895cefeeb64895e"
+      url "https://github.com/specnaut/specnaut-cli/releases/download/v10.0.0/specnaut-linux-arm64"
+      sha256 "add0709809e4c0dd2df696335030c7404b9bb1d743911574bf8d523623abb4a3"
     end
     on_intel do
-      url "https://github.com/specnaut/specnaut-cli/releases/download/v9.5.1/specnaut-linux-x64"
-      sha256 "7e168948a549980e1da4f47044761f83dcb3b85cd4549abb1eab282a45bfc15a"
+      url "https://github.com/specnaut/specnaut-cli/releases/download/v10.0.0/specnaut-linux-x64"
+      sha256 "9e520c14a4b5c02bfe0917c604059b5016181d66da47421af851b0a27b0ba59a"
     end
   end
 
